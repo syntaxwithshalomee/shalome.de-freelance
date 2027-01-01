@@ -178,6 +178,20 @@ section{padding-block:4.5rem}
 .steps strong{display:block;font-family:var(--font-serif);font-size:1.25rem}
 .steps span.d{display:block;color:var(--muted);font-size:.95rem;margin-top:.3rem}
 
+/* selected work */
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem}
+.project{display:flex;flex-direction:column;background:#fff;border:1.5px solid var(--lilac-200);border-radius:28px;overflow:clip}
+.project:hover{box-shadow:0 24px 50px rgba(101,39,214,.16);border-color:var(--purple-400)}
+.project .shot{display:block;aspect-ratio:880/554;background:var(--lilac-100);border-bottom:1px solid var(--lilac-200)}
+.project .shot img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.project:hover .shot img{transform:scale(1.03)}
+.project-body{padding:1.6rem 1.8rem 1.8rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.project h3{font-size:1.7rem}
+.project-body > p:not(.eyebrow):not(.tags){color:var(--muted)}
+.project .tags{font-family:var(--font-mono);font-size:.78rem;color:var(--purple-600)}
+.project-links{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:auto;padding-top:.6rem}
+.project-links .btn{padding:.6rem 1.2rem;font-size:.92rem}
+
 /* online: github + linkedin + cv */
 .online{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
 .link-card{display:flex;flex-direction:column;gap:.6rem;text-decoration:none;background:#fff;border:1.5px solid var(--lilac-200);border-radius:24px;padding:1.8rem}
@@ -241,7 +255,7 @@ footer a:hover{color:var(--purple-600)}
   .band{padding:2.2rem 1.6rem;border-radius:28px}
   .contact{padding:2.4rem 1.6rem;border-radius:28px}
   .checks,.trust{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .online{grid-template-columns:minmax(0,1fr)}
+  .online,.work{grid-template-columns:minmax(0,1fr)}
   .steps{grid-template-columns:minmax(0,1fr);gap:1.4rem}
   .steps::before{display:none}
   .steps li{display:grid;grid-template-columns:3.1rem minmax(0,1fr);column-gap:1rem;text-align:left}
@@ -283,6 +297,7 @@ footer a:hover{color:var(--purple-600)}
     <nav aria-label="Sections">
       <ul id="navList">
         <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
         <li><a href="#security">Security</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#process">Process</a></li>
@@ -424,9 +439,45 @@ footer a:hover{color:var(--purple-600)}
     </ol>
   </section>
 
+  <section id="work">
+    <div class="head reveal">
+      <p class="eyebrow">Selected work</p>
+      <h2>Projects I have <em>designed &amp; built</em></h2>
+      <p class="sub">Live sites you can click through, with the full source code on GitHub.</p>
+    </div>
+    <div class="work reveal">
+      <article class="project tilt glare" data-tilt="5">
+        <a class="shot" href="https://syntaxwithshalomee.github.io/TheVantage/" target="_blank" rel="noopener"><img src="work/the-vantage.jpg" alt="Screenshot of The Vantage homepage with an interactive map of Zimbabwe" width="880" height="554" loading="lazy"></a>
+        <div class="project-body">
+          <p class="eyebrow">Concept portal · 2026</p>
+          <h3>The Vantage</h3>
+          <p>A development portal for 10 imagined malls across Zimbabwe, with live search and filters, an interactive map, a phased roadmap and detail pages with hand-coded SVG architecture drawn for each mall.</p>
+          <p class="tags">HTML · CSS · JavaScript · JSON data · Python API</p>
+          <div class="project-links">
+            <a class="btn solid" href="https://syntaxwithshalomee.github.io/TheVantage/" target="_blank" rel="noopener">Visit site ↗</a>
+            <a class="btn" href="https://github.com/syntaxwithshalomee/TheVantage" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="project tilt glare" data-tilt="5">
+        <a class="shot" href="https://syntaxwithshalomee.github.io/new.moon.com/" target="_blank" rel="noopener"><img src="work/new-moon.jpg" alt="Screenshot of the New Moon homepage with a golden crescent moon over a mall interior" width="880" height="554" loading="lazy"></a>
+        <div class="project-body">
+          <p class="eyebrow">Brand site · 2024, rebuilt 2027</p>
+          <h3>New Moon</h3>
+          <p>The website for my youth-led initiative to bring a modern mall to every city in Zimbabwe: an animated moon-phase hero, the brand story, national goals and an accessible image gallery.</p>
+          <p class="tags">Responsive design · accessibility · lightbox · performance</p>
+          <div class="project-links">
+            <a class="btn solid" href="https://syntaxwithshalomee.github.io/new.moon.com/" target="_blank" rel="noopener">Visit site ↗</a>
+            <a class="btn" href="https://github.com/syntaxwithshalomee/new.moon.com" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <section id="online">
     <div class="head reveal">
-      <p class="eyebrow">See my work</p>
+      <p class="eyebrow">Find me online</p>
       <h2>Code, career and <em>credentials</em></h2>
       <p class="sub">Look through my projects and background before we talk.</p>
     </div>
